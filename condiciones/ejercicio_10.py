@@ -7,3 +7,12 @@
 #       Imprimir "Come antes de entrenar"
 #    Si energia < 7:
 #       Imprimir "Descansa"
+input_energia = int(input("Ingrese su nivel de energia (numero entero): "))
+input_ha_comido = input("¿Ha comido? (s/n): ").strip().lower() == 's'
+
+if input_energia >= 7 and input_ha_comido:
+    print("Entrenamiento fuerte")
+elif input_energia >= 7 and not input_ha_comido:
+    print("Come antes de entrenar")
+else:
+    print("Descansa")
