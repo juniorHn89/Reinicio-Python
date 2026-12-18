@@ -13,3 +13,34 @@
 #       Imprimir "Te falta la llave"
 #    Si nivel < 10:
 #       Imprimir "Nivel insuficiente"
+
+while True:
+    try:
+        nivel = int(input("Ingresa el nivel: "))
+        break
+
+    except ValueError:
+        print("Nivel inválido")
+
+while True:
+    llave_acceso = input("¿Tienes llave? (s/n): ").lower().strip()
+
+    if llave_acceso in ("s", "si", "sì"):
+        respuesta = True
+        break
+
+    elif llave_acceso in ("n", "no"):
+        respuesta = False
+        break
+
+    else:
+        print("Respuesta invalida")
+
+if nivel >= 10 and respuesta:
+    print("Accedes al nivel secreto")
+
+if nivel >= 10 and not respuesta:
+    print("Te falta la llave")
+
+if nivel < 10:
+    print("Nivel insuficiente")
