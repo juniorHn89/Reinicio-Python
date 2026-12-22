@@ -13,3 +13,21 @@
 #       Imprimir "Come antes de entrenar"
 #    Si energia < 7:
 #       Imprimir "Descansa"
+while True:
+    try:
+        energia = int(input("Cuanto tienes de Energia? : "))
+
+    except ValueError:
+        print("Energia insuficiente")
+
+while True:
+        
+    if energia == 10:
+        respuesta = True
+    break
+
+    elif energia < 10:
+        respuesta = False
+    break
+
+    print("Energia insuficiente")
