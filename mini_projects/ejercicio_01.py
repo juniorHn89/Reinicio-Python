@@ -1,6 +1,11 @@
-# PSEUDOCÓDIGO - Calculadora simple
-# 1. Pedir primer número
-# 2. Pedir operación (+, -, *, /)
-# 3. Pedir segundo número
-# 4. Realizar la operación según el símbolo
+# PSEUDOCï¿½DIGO - Calculadora simple
+# 1. Pedir primer nï¿½mero
+# 2. Pedir operaciï¿½n (+, -, *, /)
+# 3. Pedir segundo nï¿½mero
+# 4. Realizar la operaciï¿½n segï¿½n el sï¿½mbolo
 # 5. Imprimir resultado
+
+numero_uno = int(input("Ingresa el numero: "))
+
+input("Que operacion deseas hacer? ")
+input("Sumar")
