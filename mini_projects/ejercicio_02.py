@@ -10,7 +10,7 @@
 import random
 
 numero = random.randint(1, 100)
-print("Número secreto:", numero)
+
 num = 0
 intentos = 0
 
